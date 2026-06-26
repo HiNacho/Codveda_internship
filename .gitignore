@@ -1,0 +1,10 @@
+.venv/
+.venv-1/
+.idea/
+.DS_Store
+__pycache__/
+*.pyc
+*.pkl
+# Large datasets if necessary
+# *.csv
+# *.zip
