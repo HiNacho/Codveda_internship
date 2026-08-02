@@ -5,6 +5,12 @@
 __pycache__/
 *.pyc
 *.pkl
-# Large datasets if necessary
-# *.csv
-# *.zip
+.ipynb_checkpoints/
+
+# Keep data directories but ignore large files
+/data/raw/*
+/data/processed/*
+/data/external/*
+!/data/raw/.gitkeep
+!/data/processed/.gitkeep
+!/data/external/.gitkeep
